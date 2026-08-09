@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Palette - HSL for better variations */
+  --color-terracotta: hsl(14, 68%, 62%);
+  --color-terracotta-dark: hsl(14, 68%, 45%);
+  --color-terracotta-light: hsl(14, 68%, 95%);
+  
+  --color-deep-green: hsl(81, 38%, 15%);
+  --color-olive-green: hsl(75, 33%, 32%);
+  
+  --color-soft-cream: hsl(60, 100%, 97%);
+  --color-premium-white: hsl(0, 0%, 100%);
+  --color-glass: hsla(0, 0%, 100%, 0.7);
+  
+  --font-sans: 'Outfit', 'Inter', sans-serif;
+  
+  --shadow-premium: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+  body {
+    @apply bg-soft-cream text-gray-800 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass border border-white/40 shadow-glass backdrop-blur-md;
+  }
+  
+  .premium-card {
+    @apply bg-white rounded-2xl shadow-premium border border-gray-100 hover:border-terracotta/20 transition-all duration-300;
+  }
+  
+  .btn-primary {
+    @apply bg-terracotta text-white px-6 py-3 rounded-xl font-semibold hover:bg-terracotta-dark transition-all duration-200 transform hover:-translate-y-0.5 active:scale-95 shadow-lg shadow-terracotta/20;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 transition-all outline-none bg-white/50 backdrop-blur-sm;
+  }
+}
