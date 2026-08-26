@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation, Outlet } from 'react-router-dom';
-import { LayoutDashboard, PlusCircle, Package, ShoppingBag, User, LogOut, Bot, Bell } from 'lucide-react';
+import { LayoutDashboard, PlusCircle, Package, ShoppingBag, User, LogOut, Bot, Bell, Calendar } from 'lucide-react';
 
 import { sellerDb as db, sellerAuth as auth } from '../../services/firebase';
 
@@ -17,6 +17,7 @@ const SellerLayout = () => {
 
     const menuItems = [
         { path: '/seller/dashboard', icon: <LayoutDashboard size={20} />, label: 'Dashboard' },
+        { path: '/scheduler', icon: <Calendar size={20} />, label: 'AI Staff Scheduler' },
         { path: '/seller/products/add', icon: <PlusCircle size={20} />, label: 'Add Product' },
         { path: '/seller/products', icon: <Package size={20} />, label: 'My Products' },
         { path: '/seller/orders', icon: <ShoppingBag size={20} />, label: 'Orders' },
@@ -30,7 +31,7 @@ const SellerLayout = () => {
             {/* Sidebar */}
             <aside className="w-64 bg-white shadow-md flex-shrink-0 hidden md:flex flex-col">
                 <div className="p-6 border-b">
-                    <h1 className="text-2xl font-bold text-terracotta">Seller Hub</h1>
+                    <h1 className="text-2xl font-black text-terracotta">SyncShift Portal</h1>
                 </div>
                 <nav className="flex-grow p-4 space-y-2">
                     {menuItems.map((item) => (

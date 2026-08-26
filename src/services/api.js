@@ -4,9 +4,9 @@ const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000
 
 // Helper functions for LocalStorage fallback
 const STORAGE_KEYS = {
-    PRODUCTS: 'grammora_local_products',
-    ORDERS: 'grammora_local_orders',
-    SELLERS: 'grammora_local_sellers'
+    PRODUCTS: 'syncshift_local_products',
+    ORDERS: 'syncshift_local_orders',
+    SELLERS: 'syncshift_local_sellers'
 };
 
 const getStoredItems = (key, defaultItems = []) => {

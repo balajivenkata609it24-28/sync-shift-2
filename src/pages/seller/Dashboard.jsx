@@ -162,16 +162,42 @@ const Dashboard = () => {
             )}
 
             {/* Header / Welcome Section */}
-            <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4">
+            <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
                 <div>
                     <h1 className="text-4xl font-bold text-deep-green tracking-tight">
-                        Namaste, {user?.displayName?.split(' ')[0] || 'Artisan'}! 🙏
+                        Welcome to SyncShift Dashboard ⚡
                     </h1>
-                    <p className="text-gray-500 font-medium mt-1">Here's how your rural business is blooming today.</p>
+                    <p className="text-gray-500 font-medium mt-1">Manage workforce schedules, staff shifts, and business operations seamlessly.</p>
                 </div>
                 <div className="flex gap-3">
+                    <Link to="/scheduler">
+                        <Button variant="primary" icon={Clock} className="bg-gradient-to-r from-orange-600 to-terracotta shadow-lg shadow-orange-500/20">
+                            Launch AI Scheduler
+                        </Button>
+                    </Link>
                     <Button variant="outline" icon={BarChart3}>Export Report</Button>
-                    <Button variant="primary" icon={PlusCircle} onClick={() => setActiveTab('sell')}>Add Product</Button>
+                </div>
+            </div>
+
+            {/* AI Staff Scheduler Feature Highlight Banner */}
+            <div className="mb-10 bg-gradient-to-r from-deep-green to-emerald-900 text-white p-6 md:p-8 rounded-3xl shadow-xl flex flex-col lg:flex-row items-center justify-between gap-6 relative overflow-hidden">
+                <div className="absolute right-0 top-0 translate-x-12 -translate-y-12 w-64 h-64 bg-terracotta/20 blur-3xl rounded-full pointer-events-none"></div>
+                <div className="space-y-2 relative z-10 max-w-xl">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-orange-200 text-xs font-bold border border-white/10">
+                        <Clock size={14} className="animate-spin" />
+                        Staff Scheduling Engine Active
+                    </div>
+                    <h2 className="text-2xl md:text-3xl font-black text-white">AI Automated Staff Scheduler</h2>
+                    <p className="text-gray-200 text-sm font-medium">
+                        Automatically assign shifts, resolve roster conflicts, and balance employee working hours using smart AI algorithms.
+                    </p>
+                </div>
+                <div className="flex items-center gap-3 shrink-0 relative z-10">
+                    <Link to="/scheduler">
+                        <Button size="lg" className="bg-terracotta hover:bg-orange-700 text-white border-0 font-bold px-8 shadow-lg shadow-terracotta/30">
+                            Manage Weekly Roster →
+                        </Button>
+                    </Link>
                 </div>
             </div>
 

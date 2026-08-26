@@ -9,7 +9,7 @@ const SuccessStories = () => {
             name: 'Rani Devi',
             craft: 'Handwoven Textiles',
             location: 'Varanasi, UP',
-            story: 'Before Grammora, I struggled to find buyers for my silk sarees outside my local market. Now, my creations are shipped internationally, and I\'ve been able to send my daughters to a good school.',
+            story: 'Before SyncShift, I struggled to find efficient scheduling tools for my staff. Now, our shifts run smoothly with zero conflict.',
             color: 'bg-rose-50'
         },
         {

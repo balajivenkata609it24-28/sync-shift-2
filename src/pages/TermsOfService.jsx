@@ -13,7 +13,7 @@ const TermsOfService = () => {
 
                     <div className="space-y-6 text-gray-600 leading-relaxed font-medium">
                         <p>
-                            Welcome to Grammora. By accessing or using our marketplace uniting rural artisans with global buyers, you agree to be bound by these Terms of Service.
+                            Welcome to SyncShift. By accessing or using our AI Staff Scheduler and workforce management platform, you agree to be bound by these Terms of Service.
                         </p>
 
                         <section>

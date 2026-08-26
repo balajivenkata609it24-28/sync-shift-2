@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ShoppingBag, Menu, X, User, Heart } from 'lucide-react';
+import { Calendar, Sparkles, LayoutDashboard, Menu, X, User, Clock, Bot } from 'lucide-react';
 import Button from '../ui/Button';
 import { customerAuth as auth } from '../../services/firebase';
 import { signOut } from 'firebase/auth';
@@ -41,36 +41,44 @@ const Header = () => {
 
     const navLinks = [
         { name: 'Home', path: '/' },
-        { name: 'Shop', path: '/products' },
-        { name: 'My Orders', path: '/customer/orders' },
-        { name: 'Sell Now', path: '/become-seller' },
+        { name: 'Dashboard', path: '/dashboard' },
+        { name: 'AI Staff Scheduler', path: '/scheduler', highlight: true },
+        { name: 'AI Assistant', path: '/seller/assistant' },
     ];
 
     return (
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-                ? 'h-20 bg-white/80 backdrop-blur-lg shadow-sm border-b border-white/40'
+                ? 'h-20 bg-white/90 backdrop-blur-lg shadow-sm border-b border-gray-100'
                 : 'h-24 bg-transparent'
                 }`}
         >
             <div className="max-w-screen-xl mx-auto px-6 h-full flex items-center justify-between">
                 {/* Logo */}
                 <Link to="/" className="flex items-center gap-3 group">
-                    <div className="w-10 h-10 bg-terracotta text-white rounded-2xl flex items-center justify-center font-bold text-xl shadow-lg shadow-terracotta/20 transform group-hover:rotate-6 transition-transform">
-                        R
+                    <div className="w-10 h-10 bg-gradient-to-tr from-orange-600 to-terracotta text-white rounded-2xl flex items-center justify-center font-bold text-xl shadow-lg shadow-orange-500/20 transform group-hover:rotate-6 transition-transform">
+                        <Clock className="w-6 h-6 text-white" />
                     </div>
-                    <span className="text-deep-green font-bold text-2xl tracking-tight">Grammora</span>
+                    <div className="flex flex-col">
+                        <span className="text-deep-green font-black text-2xl tracking-tight leading-none">SyncShift</span>
+                        <span className="text-[10px] font-bold text-terracotta tracking-widest uppercase mt-0.5">AI Staff Scheduler</span>
+                    </div>
                 </Link>
 
                 {/* Desktop Nav */}
-                <nav className="hidden lg:flex items-center gap-10">
+                <nav className="hidden lg:flex items-center gap-8">
                     {navLinks.map((link) => (
                         <Link
                             key={link.name}
                             to={link.path}
-                            className={`text-sm font-semibold transition-colors relative py-2 group ${location.pathname === link.path ? 'text-terracotta' : 'text-gray-600 hover:text-terracotta'
+                            className={`text-sm font-bold transition-all relative py-2 flex items-center gap-1.5 ${location.pathname === link.path
+                                    ? 'text-terracotta'
+                                    : link.highlight
+                                        ? 'text-deep-green hover:text-terracotta bg-orange-50 px-3 py-1.5 rounded-full border border-orange-200'
+                                        : 'text-gray-600 hover:text-terracotta'
                                 }`}
                         >
+                            {link.highlight && <Sparkles size={14} className="text-terracotta animate-pulse" />}
                             {link.name}
                             <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-terracotta transform origin-left transition-transform duration-300 ${location.pathname === link.path ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
                                 }`}></span>
@@ -80,15 +88,10 @@ const Header = () => {
 
                 {/* Actions */}
                 <div className="flex items-center gap-3">
-                    <button className="p-2.5 text-gray-500 hover:text-terracotta hover:bg-white rounded-xl transition-all hidden sm:block">
-                        <Heart size={20} />
-                    </button>
-
-                    <Link to="/cart" className="relative p-2.5 text-gray-500 hover:text-terracotta hover:bg-white rounded-xl transition-all">
-                        <ShoppingBag size={20} />
-                        <span className="absolute top-1 right-1 bg-terracotta text-white text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full border-2 border-white">
-                            0
-                        </span>
+                    <Link to="/scheduler" className="hidden sm:flex">
+                        <Button size="md" variant="primary" icon={Sparkles} className="shadow-md shadow-terracotta/20">
+                            Launch AI Scheduler
+                        </Button>
                     </Link>
 
                     <div className="h-6 w-px bg-gray-200 mx-2 hidden lg:block"></div>
@@ -101,7 +104,7 @@ const Header = () => {
                         </div>
                     ) : (
                         <Link to="/customer/login" className="hidden lg:block font-semibold">
-                            <Button size="md" variant="primary" icon={User}>
+                            <Button size="md" variant="outline" icon={User}>
                                 Sign In
                             </Button>
                         </Link>

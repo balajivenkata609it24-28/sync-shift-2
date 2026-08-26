@@ -42,7 +42,7 @@ const Returns = () => {
                             <div className="bg-olive-green/10 p-6 rounded-2xl border border-olive-green/20">
                                 <h3 className="text-xl font-bold text-deep-green mb-2">How to Initiate a Return</h3>
                                 <p className="text-gray-700 font-medium">
-                                    Log in to your Customer Dashboard, navigate to "Orders", and select "Request Return" next to the eligible item. Alternatively, you can email our support team at <span className="text-terracotta font-bold">returns@grammora.com</span>.
+                                    Log in to your Customer Dashboard, navigate to "Orders", and select "Request Return" next to the eligible item. Alternatively, you can email our support team at <span className="text-terracotta font-bold">support@syncshift.ai</span>.
                                 </p>
                             </div>
                         </div>

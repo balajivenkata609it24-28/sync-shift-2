@@ -1,53 +1,44 @@
-# Grammora - Rural Women Entrepreneurship Marketplace
+# SyncShift - AI Staff Scheduler & Workforce Optimization Platform
 
-A digital platform empowering rural women entrepreneurs to sell their handmade products to a wider audience. This application connects artisans with customers, featuring an intuitive shopping experience and AI-powered tools for sellers.
+SyncShift is a modern workforce management platform featuring an **AI Staff Scheduler**, shift roster generator, conflict detection engine, and manager dashboard.
 
-## Features
+## 🚀 Key Features
 
-### For Customers
-- **Browse & Shop**: Explore a diverse range of products (Clothing, Home Decor, Art, etc.).
-- **Search & Filter**: Easily find products by category or keyword.
-- **Shopping Cart**: Manage items and view subtotal.
-- **Secure Checkout**: Simulated checkout flow with shipping details.
-- **Order Tracking**: Track order status (Placed, Packed, Shipped, Delivered) with a visual timeline.
+### 📅 AI Staff Scheduler
+- **Weekly Shift Matrix**: Manage Morning, Afternoon, and Night shifts across Monday to Sunday.
+- **Magic AI Schedule Generator**: Auto-assign staff to shifts with zero overlap or double-booking.
+- **Shift Conflict Detector**: Real-time alerts for understaffed shifts, overtime, and double shifts.
+- **Staff Directory & Roster**: Track employee role capacity, maximum weekly hours, and scheduled shifts.
+- **Export Schedule**: Download JSON/CSV schedule reports for payroll & attendance.
 
-### For Sellers
-- **Seller Dashboard**: Overview of sales, orders, and active products.
-- **Product Management**: Add, edit, and delete products.
-- **AI-Powered Upload**:
-    - **Image Recognition**: Automatically detects product category and tags.
-    - **Caption Generation**: Creates engaging descriptions.
-    - **Pricing Suggestion**: Recommends competitive pricing.
-    - **Demand Prediction**: Forecasts market demand.
-- **Order Management**: Process incoming orders (Pack, Ship, Deliver).
+### 📊 Manager Dashboard
+- **Live Shift Analytics**: Monitor roster coverage percentage, total scheduled hours, and active staff.
+- **One-Click Launch**: Instant access to AI Staff Scheduler and roster controls.
+- **AI Assistant**: Intelligent assistant for workforce recommendations and shift optimization.
 
-## Tech Stack
+## 🛠️ Tech Stack
 - **Frontend**: React (Vite)
 - **Styling**: Tailwind CSS
-- **Routing**: React Router DOM (v6)
+- **Routing**: React Router DOM
 - **Icons**: Lucide React
-- **State Management**: Context API (Cart, Toasts)
-- **Backend (Simulation)**: Firebase (Auth, Firestore, Storage) initialized stub, Mock Data services for AI and Orders.
+- **Deployment**: Vercel
 
-## Getting Started
+## ⚙️ Getting Started
 
-1.  **Clone the repository**
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
-3.  **Run the development server**:
-    ```bash
-    npm run dev
-    ```
-4.  **Open in browser**: `http://localhost:5173`
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-## Project Structure
-- `src/components`: Reusable UI components (Header, Footer, ProductCard, etc.).
-- `src/pages`: Application pages (Customer & Seller flows).
-- `src/context`: React Context for global state (Cart, Toasts).
-- `src/services`: Mock services for AI, Orders, and Auth.
-- `src/utils`: Helper functions and mock data.
+2. **Run dev server**:
+   ```bash
+   npm run dev
+   ```
 
-## License
+3. **Build for Production**:
+   ```bash
+   npm run build
+   ```
+
+## 📜 License
 MIT

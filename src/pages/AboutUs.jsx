@@ -14,7 +14,7 @@ const AboutUs = () => {
                             Empowering <span className="text-terracotta">Rural</span> Artisans
                         </h1>
                         <p className="text-lg text-gray-600 leading-relaxed font-medium">
-                            Grammora was born from a simple idea: to bridge the gap between traditional craftsmanship in remote Indian villages and global markets. We believe in fair trade, sustainable practices, and preserving heritage.
+                            SyncShift was born from a simple idea: to empower modern teams with AI-driven workforce management, automated staff shift scheduling, and conflict-free roster planning.
                         </p>
                     </div>
 

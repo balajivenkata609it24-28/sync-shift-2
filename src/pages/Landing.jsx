@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import { ShoppingBag, TrendingUp, Users, ArrowRight, Heart, Star, ShieldCheck } from 'lucide-react';
+import { ShoppingBag, TrendingUp, Users, ArrowRight, Heart, Star, ShieldCheck, Sparkles, Clock, LayoutDashboard } from 'lucide-react';
 import Button from '../components/ui/Button';
 import Card from '../components/ui/Card';
 
@@ -33,33 +33,32 @@ const Landing = () => {
                     <div className="max-w-screen-xl mx-auto px-6">
                         <div className="flex flex-col lg:flex-row items-center gap-16">
                             <div className="flex-1 text-center lg:text-left">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/50 border border-white shadow-sm mb-6 animate-in slide-in-from-top-4 duration-500">
+                                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-100/80 border border-orange-200 shadow-sm mb-6 animate-in slide-in-from-top-4 duration-500">
                                     <span className="flex h-2 w-2 rounded-full bg-terracotta animate-ping"></span>
-                                    <span className="text-xs font-bold text-gray-600 uppercase tracking-widest">Empowering 5000+ Rural Artisans</span>
+                                    <span className="text-xs font-bold text-terracotta uppercase tracking-widest">Next-Gen AI Workforce Management</span>
                                 </div>
-                                <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-deep-green leading-tight mb-8">
-                                    Crafted with <span className="text-terracotta relative inline-block">Love <span className="absolute bottom-2 left-0 w-full h-3 bg-terracotta/10 -z-10 rounded-full"></span></span> in Rural India.
+                                <h1 className="text-5xl md:text-7xl lg:text-7xl font-black text-deep-green leading-tight mb-8">
+                                    Smart AI <span className="text-terracotta relative inline-block">Staff Scheduler <span className="absolute bottom-2 left-0 w-full h-3 bg-terracotta/10 -z-10 rounded-full"></span></span> & Shift Roster.
                                 </h1>
                                 <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl leading-relaxed font-medium">
-                                    Discover a curated collection of organic, handmade products directly from the heart of Indian villages.
-                                    Every purchase tells a story of empowerment and tradition.
+                                    Eliminate scheduling conflicts, optimize employee shift coverage, and generate balanced rosters automatically using SyncShift's AI engine.
                                 </p>
                                 <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
-                                    <Link to="/products">
-                                        <Button size="lg" className="px-10 h-16 text-lg" icon={ShoppingBag}>
-                                            Shop Collection
+                                    <Link to="/scheduler">
+                                        <Button size="lg" className="px-10 h-16 text-lg bg-gradient-to-r from-orange-600 to-terracotta shadow-xl shadow-orange-500/20" icon={Sparkles}>
+                                            Launch AI Staff Scheduler
                                         </Button>
                                     </Link>
-                                    <Link to="/become-seller">
-                                        <Button variant="outline" size="lg" className="px-10 h-16 text-lg bg-white/50 border-gray-200 text-gray-700 hover:border-terracotta">
-                                            Become a Seller
+                                    <Link to="/dashboard">
+                                        <Button variant="outline" size="lg" className="px-10 h-16 text-lg bg-white/80 border-gray-200 text-gray-700 hover:border-terracotta" icon={LayoutDashboard}>
+                                            Explore Dashboard
                                         </Button>
                                     </Link>
                                 </div>
 
-                                <div className="mt-12 flex items-center justify-center lg:justify-start gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
-                                    <div className="flex items-center gap-2"><Star size={20} className="fill-amber-400 text-amber-400" /><span className="font-bold">4.9/5 Rating</span></div>
-                                    <div className="flex items-center gap-2"><ShieldCheck size={20} /><span className="font-bold">Secure Trade</span></div>
+                                <div className="mt-12 flex items-center justify-center lg:justify-start gap-8 opacity-90 transition-all duration-500">
+                                    <div className="flex items-center gap-2"><Star size={20} className="fill-amber-400 text-amber-400" /><span className="font-bold text-gray-700">4.9/5 Rating</span></div>
+                                    <div className="flex items-center gap-2"><ShieldCheck size={20} className="text-emerald-600" /><span className="font-bold text-gray-700">Zero Conflict Guarantee</span></div>
                                 </div>
                             </div>
 

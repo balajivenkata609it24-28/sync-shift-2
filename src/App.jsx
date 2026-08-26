@@ -1,5 +1,6 @@
 import { Routes, Route } from 'react-router-dom';
 import Landing from './pages/Landing';
+import StaffScheduler from './pages/StaffScheduler';
 import Products from './pages/customer/Products';
 import ProductDetail from './pages/customer/ProductDetail';
 import Cart from './pages/customer/Cart';
@@ -33,6 +34,10 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<Landing />} />
+      <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/scheduler" element={<StaffScheduler />} />
+      <Route path="/ai-scheduler" element={<StaffScheduler />} />
+
       <Route path="/products" element={<Products />} />
       <Route path="/products/:id" element={<ProductDetail />} />
       <Route path="/cart" element={<Cart />} />
@@ -61,6 +66,7 @@ function App() {
 
       <Route path="/seller" element={<SellerLayout />}>
         <Route path="dashboard" element={<Dashboard />} />
+        <Route path="scheduler" element={<StaffScheduler />} />
         <Route path="products" element={<ProductList />} />
         <Route path="products/add" element={<ProductUpload />} />
         <Route path="orders" element={<SellerOrders />} />

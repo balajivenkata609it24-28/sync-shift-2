@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
                         <section>
                             <h2 className="text-2xl font-bold text-terracotta mb-4">1. Collection of Information</h2>
                             <p>
-                                Grammora respects your privacy. We collect information you provide directly to us when you create an account, make a purchase, or communicate with us. This includes your name, email, shipping address, and payment details. We also collect data from artisans to verify their identity and products.
+                                SyncShift respects your privacy. We collect information you provide directly to us when you create an account, schedule shifts, or communicate with us. This includes your name, email, workforce details, and scheduling preferences.
                             </p>
                         </section>
 
